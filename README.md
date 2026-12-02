@@ -2261,6 +2261,7 @@ ProWorkflow is an online project management software that enables you to keep ac
 
  - [Bitdefender GravityZone MCP Server](https://mcp.pipedream.com/app/bitdefender_gravityzone) - Cyber Security Platform
  - [HackerOne MCP Server](https://mcp.pipedream.com/app/hackerone) - Attack Resistance Platform combines the most creative human intelligence with the latest artificial intelligence to reduce threat exposure at all stages of the software development lifecycle.
+ - [Soloknuckle MCP Server](https://github.com/z99wE/soloknuckle) - Open-source local MCP server and CLI for AI-assisted development hygiene: secret scanning, destructive-command interception, quality/test gates, and flaky-test detection. Runs locally on Node.js 20+ with no API key.
 
 ### <a name="home-automation"></a>Smart Home Automation
 
