@@ -2259,6 +2259,7 @@ ProWorkflow is an online project management software that enables you to keep ac
 
 ### <a name="security"></a>Security
 
+ - [OLEG Verification & Security Audit MCP Server](https://github.com/foredstudio/oleg-x402-tools) - Remote Streamable HTTP MCP server (`https://x402.fored.id/mcp`) providing 31 DNS/TLS, X.509, HTTP headers, OpenAPI/JSON Schema, RDAP, email anti-spoofing, and npm/PyPI/GitHub supply-chain audit tools (15 free previews + 16 Base USDC x402 endpoints).
  - [Bitdefender GravityZone MCP Server](https://mcp.pipedream.com/app/bitdefender_gravityzone) - Cyber Security Platform
  - [HackerOne MCP Server](https://mcp.pipedream.com/app/hackerone) - Attack Resistance Platform combines the most creative human intelligence with the latest artificial intelligence to reduce threat exposure at all stages of the software development lifecycle.
 
