@@ -1176,6 +1176,7 @@ how they act, and how much your marketing is really worth."
  - [Typless MCP Server](https://mcp.pipedream.com/app/typless) - Typless is an easy-to-use invoice OCR REST API powered by AI
  - [U301 MCP Server](https://mcp.pipedream.com/app/u301) - Create short links, QRCodes, with your own domain. Share them anywhere. Track what’s working, and what’s not.
  - [UK gov Vehicle Enquiry API MCP Server](https://mcp.pipedream.com/app/uk_gov_vehecle_enquiry_api) - The DVLA Vehicle Enquiry API is a RESTful service that provides vehicle details of a specified vehicle. It uses the vehicle registration number as input to search and provide details of the vehicle.
+ - [UnHideA Wall Street Research MCP Server](https://unhidea.com/en/mcp) - Remote Streamable HTTP & OAuth 2.0 MCP server (`https://mcp.unhidea.com/mcp`) providing 14 Wall Street equity research tools: sell-side broker briefs, cross-bank company packs, target-price/forecast history, and point-in-time research replay.
  - [Unstructured MCP Server](https://mcp.pipedream.com/app/unstructured) - The Unstructured Data ETL for Your LLM.
  - [WhatConverts MCP Server](https://mcp.pipedream.com/app/whatconverts) - Get marketing clarity with CallTracking and LeadTracking.
  - [Wiza MCP Server](https://mcp.pipedream.com/app/wiza) - Wiza is a tool that helps you find and export accurate contact data for prospects from LinkedIn.
