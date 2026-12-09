@@ -2055,6 +2055,7 @@ Get the all-in-one marketing platform you need to grow your business and a team 
 
 ### <a name="productivity"></a>Productivity
 
+ - [CareerBoom MCP Server](https://mcp.careerboom.ai) - AI job search platform with resume & cover letter builders, job matching, and auto-apply.
  - [10to8 MCP Server](https://mcp.pipedream.com/app/tento8) - "More Than Just #AppointmentSchedulingSoftware; 10to8 Makes Bookings Happen
 
 Reduce appointment admin from 10 minutes to 8 seconds and get to full capacity."
@@ -2521,7 +2522,8 @@ Natively integrate user research with minimal dev attention, privacy-first."
  - [Product Fruits MCP Server](https://mcp.pipedream.com/app/product_fruits) - User onboarding platform that brings results
  - [Productlane MCP Server](https://mcp.pipedream.com/app/productlane) - The future of Product Discovery. Exclusively for Linear.
  - [Push by Techulus MCP Server](https://mcp.pipedream.com/app/push_by_techulus) - Push offers a cross-platform solution for sending push notifications via code and no-code to deliver transactional information in real-time. Get Started for free.
- - [Pusher MCP Server](https://mcp.pipedream.com/app/pusher) - Hosted APIs that are flexible,  scalable, and easy to integrate
+ - [Pusher MCP Server](https://mcp.pipedream.com/app/pusher) - Hosted APIs that are flexible,
+ scalable, and easy to integrate
  - [Python MCP Server](https://mcp.pipedream.com/app/python) - Anything you can do in Python can be done in a Pipedream Workflow. This includes using any of the 350,000+ PyPi packages available in your Python powered workflows.
  - [Qntrl MCP Server](https://mcp.pipedream.com/app/qntrl) - Gain visibility, control and automation with an all-in-one Workflow Orchestration Software
  - [Ragic MCP Server](https://mcp.pipedream.com/app/ragic) - "Be your own data expert!
