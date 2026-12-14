@@ -235,6 +235,7 @@ A curated list of awesome Model Context Protocol (MCP) servers.
  - [y.gy MCP Server](https://mcp.pipedream.com/app/y_gy) - Free QR Code Creator and Link Shortener
  - [Zep MCP Server](https://mcp.pipedream.com/app/zep) - The Foundational Memory Layer for AI. Equip your agents with the knowledge to complete tasks, from the mundane to monumental.
  - [Zylvie MCP Server](https://mcp.pipedream.com/app/zylvie) - High-Converting Cart Software - Sell Digital Products & Subscriptions.
+ - [Forbidden Peach](https://forbiddenpeach.adamland.net/mcp) - Free AI story videos.
 
 ### <a name="business-management"></a>Business Management
 
