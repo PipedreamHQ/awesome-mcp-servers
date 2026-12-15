@@ -1331,6 +1331,8 @@ Open source plugins for metrics about your programming"
  - [WhoisFreaks MCP Server](https://mcp.pipedream.com/app/whoisfreaks) - Best Source For Domain WHOIS Database and API.
  - [ZeroBounce MCP Server](https://mcp.pipedream.com/app/zerobounce) - ZeroBounce is an email validation and deliverability platform helping more than 150,000 customers reduce bounces and land their emails in the inbox.
  - [Zoho Creator MCP Server](https://mcp.pipedream.com/app/zoho_creator) - Low-code platform
+- [joenayer/computer-use-mini](https://github.com/joenayer/computer-use-mini) - Single ~8 MB Rust MCP server for signed-in Chrome browser automation (Manifest V3 extension), desktop GUI control, persistent PTY shells, and filesystem tools across Windows, Linux, and macOS.
+
 
 ### <a name="entertainment"></a>Entertainment
 
