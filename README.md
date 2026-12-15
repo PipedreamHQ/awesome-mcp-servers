@@ -43,6 +43,7 @@ A curated list of awesome Model Context Protocol (MCP) servers.
 
  - [AgentQL MCP Server](https://mcp.pipedream.com/app/agentql) - Make the Web AI-Ready
  - [Agenty MCP Server](https://mcp.pipedream.com/app/agenty) - Robotic Process Automation Software
+ - [NENE Video MCP Server](https://nene.video/claude-mcp-video-generator) - Remote zero-key MCP server for composing 60fps HTML motion videos and UI product demos
  - [AI Textraction MCP Server](https://mcp.pipedream.com/app/ai_textraction) - Extract any custom user-defined entities from free text such as names, dates, prices and more!
  - [AI/ML API MCP Server](https://mcp.pipedream.com/app/ai_ml_api) - Access 200+ AI Models with a Single AI API
  - [Aidbase MCP Server](https://mcp.pipedream.com/app/aidbase) - Aidbase - AI-Powered support for your SaaS startup
