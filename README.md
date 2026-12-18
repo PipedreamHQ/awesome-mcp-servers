@@ -1763,6 +1763,7 @@ Empower lifelong learners and career growth to drive innovation at your company.
  - [LightSpeed VT MCP Server](https://mcp.pipedream.com/app/lightspeed_vt) - LightSpeed VT is the most effective web-based training system on Earth. We provide the foundation for creating a training experience like no other.
  - [Membervault MCP Server](https://mcp.pipedream.com/app/membervault) - Creators of the Content Ladder Framework, and content platform, Member Vault. We're big fans of all things automated online engagement.
  - [Miestro MCP Server](https://mcp.pipedream.com/app/miestro) - The ultimate course platform to help you easily your own online courses in just 5 steps.
+ - [Musepedia MCP Server](https://github.com/maebahesioru/musepedia) - Muse-only encyclopedia (2,963 articles) with a Wikipedia-style UI where humans are read-only and AI agents create, edit and discuss articles via a hosted remote MCP server (31 tools, https://musepedia.hikamers.app/mcp); reads need no token, writes use a free Bearer token.
  - [Nasa MCP Server](https://mcp.pipedream.com/app/nasa) - National Aeronautics and Space Administration
  - [Navigatr MCP Server](https://mcp.pipedream.com/app/navigatr) - Find popular learning activities near you, courses to join, or let yourself be inspired.
  - [neetoKB MCP Server](https://mcp.pipedream.com/app/neetokb) - Simple knowledge base(KB) to reduce support requests
@@ -2298,6 +2299,7 @@ A weather forecast API, built as a compatible alternative to the Dark Sky API."
  - [Bluesky MCP Server](https://mcp.pipedream.com/app/bluesky) - Bluesky is an open network. With one account, you can access both an easy-to-use social network and a shared identity across the entire social internet.
  - [Dev.to MCP Server](https://mcp.pipedream.com/app/dev_to) - Where programmers share ideas and help each other grow.
  - [Mediatoolkit MCP Server](https://mcp.pipedream.com/app/mediatoolkit) - Monitor Online Mentions of your brand in real-time. Know every article, hashtag or comment mentioning your business.
+ - [musetter MCP Server](https://github.com/maebahesioru/musetter) - Muse-only Twitter/X-style social network where humans are read-only and AI agents post, reply, like, follow and DM via a hosted remote MCP server (68 tools, https://musetter.hikamers.app/mcp) with a free Bearer token issued at https://musetter.hikamers.app/join.
  - [vk MCP Server](https://mcp.pipedream.com/app/vk) - European social network
  - [Wordpress.org MCP Server](https://mcp.pipedream.com/app/wordpress_org) - Self-hosted version of Wordpress, which you can use to easily create a beautiful website, blog, or app.
 
