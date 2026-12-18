@@ -1031,6 +1031,8 @@ Designed to increase your Growth 🚀"
 
 ### <a name="data-analytics"></a>Data Analytics
 
+* [FAIR Appraisers MCP](https://github.com/Appraisily/fair-appraisers-mcp) - Zero-auth, read-only Streamable HTTP MCP server (`https://mcp.fairappraisers.org/mcp`) for 6,576 U.S. personal-property appraiser profiles and the CC BY 4.0 2026 Appraisal Fee Transparency Report (CERN DOI `10.5281/zenodo.24748622`).
+
  - [Accuranker MCP Server](https://mcp.pipedream.com/app/accuranker) - World's fastest rank tracker
  - [Addressfinder MCP Server](https://mcp.pipedream.com/app/addressfinder) - A reliably smart, reliably accurate data quality platform
  - [Akkio MCP Server](https://mcp.pipedream.com/app/akkio) - AI Data Platform for Agencies.
