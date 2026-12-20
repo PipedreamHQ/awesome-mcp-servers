@@ -2052,6 +2052,7 @@ Get the all-in-one marketing platform you need to grow your business and a team 
  - [Zagomail MCP Server](https://mcp.pipedream.com/app/zagomail) - Powerfull Email Marketing And Automation Platform.
  - [Zest MCP Server](https://mcp.pipedream.com/app/zest) - Zest is the freest, fastest gifting platform for businesses.
  - [Zeta (Boomtrain) MCP Server](https://mcp.pipedream.com/app/boomtrain) - Data-Driven Marketing
+- [traxy-ai/traxy-plugin](https://github.com/traxy-ai/traxy-plugin) - AI GTM engine for B2B teams with a hosted Streamable HTTP OAuth MCP server (`https://api.traxy.ai/api/v1/mcp`) to find B2B leads, run ICP prospecting, and execute LinkedIn and email outbound with optional user approval.
 
 ### <a name="productivity"></a>Productivity
 
