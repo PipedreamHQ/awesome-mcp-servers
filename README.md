@@ -2001,6 +2001,7 @@ It’s easy to use, highly customizable, and unbelievably affordable."
  - [SERPhouse MCP Server](https://mcp.pipedream.com/app/serphouse) - High Volume API for SEO companies, data mining services, and SEO Tool Suite as a SaaS.
  - [SharpSpring MCP Server](https://mcp.pipedream.com/app/sharpspring) - Simple, Affordable, Powerful Marketing Platform
  - [Short Menu MCP Server](https://mcp.pipedream.com/app/short_menu) - URL Shortener, Branded Links, Analytics
+ - [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Free open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`) that checks `robots.txt` across 16 AI crawlers, `llms.txt`, XML sitemaps, and SSR meta/JSON-LD/HTML structure locally with zero API key.
  - [Short.io MCP Server](https://mcp.pipedream.com/app/short) - White label URL Shortener
  - [Showpad MCP Server](https://mcp.pipedream.com/app/showpad) - Sales enablement and marketing platform leader
  - [Simplero MCP Server](https://mcp.pipedream.com/app/simplero) - All-in-one marketing software for course creators, coaches and online marketers.
@@ -2521,7 +2522,8 @@ Natively integrate user research with minimal dev attention, privacy-first."
  - [Product Fruits MCP Server](https://mcp.pipedream.com/app/product_fruits) - User onboarding platform that brings results
  - [Productlane MCP Server](https://mcp.pipedream.com/app/productlane) - The future of Product Discovery. Exclusively for Linear.
  - [Push by Techulus MCP Server](https://mcp.pipedream.com/app/push_by_techulus) - Push offers a cross-platform solution for sending push notifications via code and no-code to deliver transactional information in real-time. Get Started for free.
- - [Pusher MCP Server](https://mcp.pipedream.com/app/pusher) - Hosted APIs that are flexible,  scalable, and easy to integrate
+ - [Pusher MCP Server](https://mcp.pipedream.com/app/pusher) - Hosted APIs that are flexible,
+ scalable, and easy to integrate
  - [Python MCP Server](https://mcp.pipedream.com/app/python) - Anything you can do in Python can be done in a Pipedream Workflow. This includes using any of the 350,000+ PyPi packages available in your Python powered workflows.
  - [Qntrl MCP Server](https://mcp.pipedream.com/app/qntrl) - Gain visibility, control and automation with an all-in-one Workflow Orchestration Software
  - [Ragic MCP Server](https://mcp.pipedream.com/app/ragic) - "Be your own data expert!
