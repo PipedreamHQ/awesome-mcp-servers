@@ -2381,6 +2381,7 @@ The #1 no code platform for desktop & mobile"
  - [Bookingmood MCP Server](https://mcp.pipedream.com/app/bookingmood) - Commission free booking platform.
  - [Cartes MCP Server](https://mcp.pipedream.com/app/cartes) - Maps for everyone and everything
  - [DeTrack MCP Server](https://mcp.pipedream.com/app/detrack) - Detrack is a real-time vehicle tracking & electronic proof of delivery solution that works anywhere in the world.
+ - [Expat Radar MCP Server](https://expatradar.es/mcp-server) - Remote MCP server with structured relocation data for 23 Spanish cities and 13 coasts & islands: cost of living, climate, comparisons, relocation agencies and immigration lawyers.
  - [ExpoFP MCP Server](https://mcp.pipedream.com/app/expofp) - Create interactive Expo floor plans
  - [Foursquare MCP Server](https://mcp.pipedream.com/app/foursquare) - Independent location data platform
  - [Google Maps (Places API) MCP Server](https://mcp.pipedream.com/app/google_maps_platform) - Find what you need by getting the latest information on businesses, including grocery stores, pharmacies and other important places with Google Maps.
