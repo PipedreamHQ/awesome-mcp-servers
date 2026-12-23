@@ -476,6 +476,7 @@ with ShipHero."
  - [Zenventory MCP Server](https://mcp.pipedream.com/app/zenventory) - All-In-One Platform for E-Commerce Operations Success
  - [Zoho Desk MCP Server](https://mcp.pipedream.com/app/zoho_desk) - Omnichannel customer service software to delight and retain customers.
  - [Zoho Inventory MCP Server](https://mcp.pipedream.com/app/zoho_inventory) - Inventory Management | Online Inventory Software
+- [IncoDesk MCP Server](https://github.com/yinghang815-create/incodesk-mcp) (`https://incodesk.com/api/mcp`) - Local-first international trade compliance and sourcing MCP server by ChinaBrandPath (Jinhua Wozan Technology Co., Ltd.) providing 18-digit China USCC verification, WCO 6-digit HS code lookup, Incoterms 2020 DDP/CIF/FOB landed-cost modeling, and ISO 2859-1 AQL inspection math.
 
 ### <a name="commerce"></a>Commerce
 
