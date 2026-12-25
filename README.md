@@ -235,6 +235,7 @@ A curated list of awesome Model Context Protocol (MCP) servers.
  - [y.gy MCP Server](https://mcp.pipedream.com/app/y_gy) - Free QR Code Creator and Link Shortener
  - [Zep MCP Server](https://mcp.pipedream.com/app/zep) - The Foundational Memory Layer for AI. Equip your agents with the knowledge to complete tasks, from the mundane to monumental.
  - [Zylvie MCP Server](https://mcp.pipedream.com/app/zylvie) - High-Converting Cart Software - Sell Digital Products & Subscriptions.
+- [Sculta Cloud MCP](https://sculta.org/guides/sculta-mcp-setup/) - Remote Streamable HTTP MCP server (`https://sculta.org/mcp`) for generating watertight 3D CAD models (STL/STEP/3MF/GLB) and PBR 3D sculpts.
 
 ### <a name="business-management"></a>Business Management
 
@@ -2521,7 +2522,8 @@ Natively integrate user research with minimal dev attention, privacy-first."
  - [Product Fruits MCP Server](https://mcp.pipedream.com/app/product_fruits) - User onboarding platform that brings results
  - [Productlane MCP Server](https://mcp.pipedream.com/app/productlane) - The future of Product Discovery. Exclusively for Linear.
  - [Push by Techulus MCP Server](https://mcp.pipedream.com/app/push_by_techulus) - Push offers a cross-platform solution for sending push notifications via code and no-code to deliver transactional information in real-time. Get Started for free.
- - [Pusher MCP Server](https://mcp.pipedream.com/app/pusher) - Hosted APIs that are flexible,  scalable, and easy to integrate
+ - [Pusher MCP Server](https://mcp.pipedream.com/app/pusher) - Hosted APIs that are flexible,
+ scalable, and easy to integrate
  - [Python MCP Server](https://mcp.pipedream.com/app/python) - Anything you can do in Python can be done in a Pipedream Workflow. This includes using any of the 350,000+ PyPi packages available in your Python powered workflows.
  - [Qntrl MCP Server](https://mcp.pipedream.com/app/qntrl) - Gain visibility, control and automation with an all-in-one Workflow Orchestration Software
  - [Ragic MCP Server](https://mcp.pipedream.com/app/ragic) - "Be your own data expert!
