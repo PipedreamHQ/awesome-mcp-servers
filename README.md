@@ -680,6 +680,7 @@ Fast, convenient, and error-free, the Snapdocs digital mortgage closing platform
  - [Yotpo - Reviews & Ratings MCP Server](https://mcp.pipedream.com/app/yotpo) - Yotpo is an eCommerce marketing platform with the most advanced solutions for customer reviews, visual marketing, loyalty, referrals, and SMS marketing.
  - [Zoho Books MCP Server](https://mcp.pipedream.com/app/zoho_books) - Online accounting software
  - [Zuora Billing MCP Server](https://mcp.pipedream.com/app/zuora) - Zuora’s Subscription Economy® billing solutions help businesses monetize their innovations through flexible pricing strategies and simple, automated billing operations.
+ - [OpenGrid MCP Server](https://github.com/aidenrichtwitter-glitch/solana-paper-trading-mcp) (https://mcp.opengrid.us/mcp) - Hosted MCP server for non-custodial Solana grid trading on Jupiter, with free Solana paper trading and devnet paper leverage.
 
 ### <a name="communication"></a>Communication
 
