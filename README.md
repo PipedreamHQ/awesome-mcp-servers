@@ -2256,6 +2256,7 @@ ProWorkflow is an online project management software that enables you to keep ac
  - [Zoho Projects MCP Server](https://mcp.pipedream.com/app/zoho_projects) - Online Project Management Software & Tools
  - [Zoho Sheet MCP Server](https://mcp.pipedream.com/app/zoho_sheet) - Create spreadsheets your teams can easily collaborate on for free. Powered with an automated data processor, an AI-assisted data analyst, and 1000+ integration possibilities, Zoho Sheet makes data handling easier and more effective.
  - [Zoho Tables MCP Server](https://mcp.pipedream.com/app/zoho_tables) - Collaborative Work Management Tool
+- [IPtorch Patent Search MCP](https://iptorch.com/free-patent-search-connector) - Free remote MCP server for searching 7.2M US and EP mechanical patents and running pay-per-run claim charts.
 
 ### <a name="security"></a>Security
 
