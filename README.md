@@ -680,6 +680,7 @@ Fast, convenient, and error-free, the Snapdocs digital mortgage closing platform
  - [Yotpo - Reviews & Ratings MCP Server](https://mcp.pipedream.com/app/yotpo) - Yotpo is an eCommerce marketing platform with the most advanced solutions for customer reviews, visual marketing, loyalty, referrals, and SMS marketing.
  - [Zoho Books MCP Server](https://mcp.pipedream.com/app/zoho_books) - Online accounting software
  - [Zuora Billing MCP Server](https://mcp.pipedream.com/app/zuora) - Zuora’s Subscription Economy® billing solutions help businesses monetize their innovations through flexible pricing strategies and simple, automated billing operations.
+- [WareRushAI](https://github.com/gastom1987-prog/WareRushAI-Public) - Official OAuth 2.1 Streamable HTTP MCP server (`https://warerushai.com/mcp`) for European multichannel e-commerce, multi-warehouse inventory sync, automated EU VAT invoicing, and 60+ parcel carrier shipments.
 
 ### <a name="communication"></a>Communication
 
